@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAILbravo</title>
+<style>
+  :root {
+    --bg: #0c0c0e;
+    --lime: #d7ff3f;
+    --coral: #ff5a4e;
+    --cyan: #3ff0e0;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: var(--bg);
+    color: #f2f2f2;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 20px 64px;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  /* kintsugi crack motif, subtle background */
+  .crack {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    opacity: 0.15;
+    pointer-events: none;
+  }
+
+  .content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  h1 {
+    font-family: Georgia, serif;
+    font-size: 2.4rem;
+    letter-spacing: 0.03em;
+    color: var(--lime);
+    margin-bottom: 6px;
+    text-align: center;
+  }
+
+  .tagline {
+    font-size: 0.85rem;
+    color: #999;
+    text-align: center;
+    max-width: 320px;
+    line-height: 1.5;
+    margin-bottom: 40px;
+  }
+
+  .links {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  a.link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 18px 20px;
+    background: #17171b;
+    border: 1px solid #2a2a2e;
+    border-radius: 10px;
+    color: #f2f2f2;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    transition: border-color 0.25s ease, transform 0.15s ease, color 0.25s ease;
+  }
+
+  a.link:hover,
+  a.link:active {
+    border-color: var(--lime);
+    color: var(--lime);
+    transform: translateY(-2px);
+  }
+
+  a.link .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--coral);
+    flex-shrink: 0;
+  }
+
+  a.link:nth-child(2) .dot { background: var(--cyan); }
+  a.link:nth-child(3) .dot,
+  a.link:nth-child(4) .dot { background: var(--lime); }
+
+  footer {
+    margin-top: 56px;
+    font-size: 0.7rem;
+    color: #555;
+    letter-spacing: 0.05em;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<svg class="crack" viewBox="0 0 400 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <path d="M50 0 L120 180 L80 260 L180 340 L140 460 L220 560 L190 680 L260 800"
+        stroke="#d7ff3f" stroke-width="1.2" fill="none" />
+  <path d="M350 0 L300 140 L340 220 L270 320 L310 420 L250 540 L290 640 L230 800"
+        stroke="#ff5a4e" stroke-width="1" fill="none" />
+</svg>
+
+<div class="content">
+  <h1>FAILbravo</h1>
+  <p class="tagline">nipox, a cure for ocd, iamnephew — ora FAILbravo.</p>
+
+  <div class="links">
+    <a class="link" href="https://acureforocd.bandcamp.com/album/acureforocd" target="_blank" rel="noopener">
+      <span class="dot"></span> Bandcamp — AcureforOCD
+    </a>
+    <a class="link" href="https://soundcloud.com/nipox" target="_blank" rel="noopener">
+      <span class="dot"></span> SoundCloud — nipox
+    </a>
+    <a class="link" href="https://www.youtube.com/@IAMNEPHEW" target="_blank" rel="noopener">
+      <span class="dot"></span> YouTube — IAMNEPHEW
+    </a>
+    <a class="link" href="https://www.youtube.com/@FAILbravo-Topic" target="_blank" rel="noopener">
+      <span class="dot"></span> YouTube — FAILbravo (Topic)
+    </a>
+  </div>
+
+  <footer>FAILBRAVO</footer>
+</div>
+
+</body>
+</html>
